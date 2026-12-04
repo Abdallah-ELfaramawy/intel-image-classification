@@ -1,0 +1,17 @@
+{
+  "scratch_baseline": {
+    "accuracy": 0.8380281690140845,
+    "macro_f1": 0.8379814495755133,
+    "train_val_gap": 0.16779416799545288
+  },
+  "scratch_improved": {
+    "accuracy": 0.8681533646322379,
+    "macro_f1": 0.8691982341715364,
+    "train_val_gap": 0.07201230525970459
+  },
+  "efficientnetb0_transfer": {
+    "accuracy": 0.9323161189358372,
+    "macro_f1": 0.9334848077244892,
+    "train_val_gap": -0.0007569193840026855
+  }
+}
